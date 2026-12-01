@@ -87,7 +87,7 @@ To begin weight painting the Head mesh object:
 
 1. In Object Mode, click the **armature** then hold <kbd>Shift</kbd> and click the **Head mesh object**.
 2. In the Mode dropdown, switch to **Weight Paint** mode.
-3. Hold <kbd>Shift</kbd> and click the **Upper Torso bone**. The head should be completely blue as the Upper Torso doesn't yet influence any head vertices.
+3. Hold <kbd>Alt</kbd> and click the **Upper Torso bone**. Th Torso doesn't yet influence any head vertices.
 
    <video controls src="../../assets/modeling/meshes/skinning-humanoid/3-select-head.mp4" width="100%"></video>
 
